@@ -11,4 +11,4 @@ A better-looking GitHub interface that works with any theme
 
 # Installation
 Layoutify for GitHub requires the Stylus browser extension  
-*Try Layoutify in https://userstyles.world/style/32146*
+*Try Layoutify at https://userstyles.world/style/32146*
