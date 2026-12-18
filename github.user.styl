@@ -1,0 +1,110 @@
+/* ==UserStyle==
+
+@name         GitHub-Layoutify
+@namespace    github.com/sp4ce99/github-layoutify
+@description  A better-looking interface for GitHub
+@author       sp4ce <hello@sp4ce.dev> (https://github.com/sp4ce99)
+@homepageURL  https://github.com/sp4ce99/github-layoutify
+@supportURL   https://github.com/sp4ce99/github-layoutify/issues
+@version      0.0.1
+@license      MIT
+@preprocessor stylus
+
+@var number pagewidth "Content Width" 1180
+
+==/UserStyle== */
+@-moz-document domain("github.com") {
+  :root {
+    --custom-size: clamp(0px, calc(100vw - 112px), unit(pagewidth, px));
+    --custom-radius: 10px;
+  }
+  @media (min-width: 1012px) {
+    /* GitHub status in profile info HIDDEN */
+    .page-profile .user-status-circle-badge-container {
+      display: none !important;
+    }
+    .prc-components-UnderlineWrapper-eT-Yj {
+      box-shadow: none !important;
+    }
+    .GlobalNav {
+      border-radius: 0 0 15px 15px !important;
+      box-shadow: none !important;
+      border: 1px solid var(--borderColor-default);
+      border-top: 0;
+    }
+    .header-wrapper,
+    .GlobalNav {
+      width: var(--custom-size);
+      margin: 0 auto;
+    }
+    #ui-service-main-content,
+    .application-main {
+      border: 1px solid var(--borderColor-default);
+      border-bottom: 0;
+      border-radius: var(--custom-radius) var(--custom-radius) 0 0;
+      width: var(--custom-size);
+      margin: 0 auto;
+      margin-top: 30px;
+    }
+    aside,
+    .dashboard-sidebar,
+    .feed-background,
+    .sidebar__B0iMaS,
+    .application-main > div {
+      border-top-left-radius: var(--custom-radius) !important;
+    }
+    .page-profile .Layout-sidebar {
+      position: sticky;
+      top: 30px;
+      align-self: start;
+      max-height: 100vh;
+      overflow-y: auto;
+      margin-top: var(--base-size-16, 16px) !important;
+    }
+    .page-profile .h-card {
+      margin-top: 0 !important;
+    }
+    .page-profile .avatar-user {
+      border: 0 !important;
+      box-shadow: none !important;
+      border-radius: var(--custom-radius) !important;
+    }
+    .page-profile .position-relative.d-inline-block.col-2.col-md-12.tmp-mr-3.tmp-mr-md-0.flex-shrink-0 {
+      width: 70px;
+    }
+    .page-profile .clearfix.d-flex.d-md-block.flex-items-center.tmp-mb-4.tmp-mb-md-0 {
+      display: flex !important;
+    }
+    .page-profile .vcard-names-container {
+      margin-left: 15px !important;
+    }
+    .page-profile .clearfix.d-flex.d-md-block.flex-items-center.tmp-mb-4.tmp-mb-md-0 {
+      margin-bottom: 10px !important;
+    }
+    .prc-Avatar-Avatar-0xaUi {
+      box-shadow: none !important;
+      border: 0!important;
+      width: 30px;
+      height: 30px;
+    }
+    .container-xl {
+      min-width: 100%;
+      margin: 0;
+    }
+    .prc-PageLayout-PaneWrapper-pHPop {
+      position: sticky;
+      top: 0;
+      max-height: 100vh;
+      overflow-y: auto;
+    }
+    .prc-PageLayout-Header-0of-R {
+      margin-top: 5px;
+    }
+    .Banner {
+      max-width: var(--custom-size) !important;
+      margin: 15px 15px 0 15px !important;
+      border: 1px solid var(--borderColor-accent-muted) !important;
+      border-radius: 5px !important;
+    }
+  }
+}
