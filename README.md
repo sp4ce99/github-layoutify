@@ -10,6 +10,5 @@ A better-looking GitHub interface that works with any theme
 <img src="https://img.shields.io/badge/GitHub-Layoutify-black.svg?logo=github"></p>
 
 # Installation
-
-https://userstyles.world/style/32146  
-**Layoutify for GitHub requires the Stylus browser extension.*
+Layoutify for GitHub requires the Stylus browser extension  
+*Try Layoutify in https://userstyles.world/style/32146*
