@@ -1,6 +1,6 @@
 # GitHub Layoutify
 
-A better-looking interface for GitHub
+A better-looking GitHub interface that works with any theme
 
 <img src="preview/screenshot-2026-12-18_09-41-02-firefox.png" width="100%" alt="Preview">
 
