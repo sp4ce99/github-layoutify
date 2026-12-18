@@ -11,5 +11,5 @@ A better-looking GitHub interface that works with any theme
 
 # Installation
 
-
+https://userstyles.world/style/32146  
 **Layoutify for GitHub requires the Stylus browser extension.*
